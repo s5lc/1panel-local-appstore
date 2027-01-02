@@ -1,0 +1,46 @@
+{
+  "build_time": "2027-01-02T01:04:04Z",
+  "source_sha": "18e6cd56948fba7634175b5705e6e0d207e000ff",
+  "upstream": [
+    {
+      "name": "Official",
+      "upstream_repo": "https://github.com/1Panel-dev/appstore.git",
+      "upstream_sha": "bae532ed37ae10ca16562edfa6842b000df94290"
+    },
+    {
+      "name": "qyl27-1panel-user-repo",
+      "upstream_repo": "https://github.com/qyl27/1panel-user-appstore.git",
+      "upstream_sha": "646d183b78daa686d7bebfc4c1f65a35274f6e6c"
+    }
+  ],
+  "apps": [
+    {
+      "name": "openlist",
+      "upstream": "Official"
+    },
+    {
+      "name": "oceanbase",
+      "upstream": "Official"
+    },
+    {
+      "name": "mautrix-telegram",
+      "upstream": "qyl27-1panel-user-repo"
+    },
+    {
+      "name": "sub-store",
+      "upstream": "qyl27-1panel-user-repo"
+    },
+    {
+      "name": "cli-proxy-api",
+      "upstream": "qyl27-1panel-user-repo"
+    },
+    {
+      "name": "reposilite",
+      "upstream": "qyl27-1panel-user-repo"
+    },
+    {
+      "name": "mailpit",
+      "upstream": "qyl27-1panel-user-repo"
+    }
+  ]
+}
